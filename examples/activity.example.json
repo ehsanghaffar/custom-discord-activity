@@ -1,0 +1,19 @@
+{
+  "applicationId": "607352899214901248",
+  "name": "{app_name}",
+  "details": "{details}",
+  "state": "{state}",
+  "type": "playing",
+  "timestampMode": "now",
+  "largeImage": "logo",
+  "largeText": "{large_text}",
+  "button1": { "text": "{button1_text}", "url": "{button1_url}" },
+  "vars": {
+    "app_name": "My Custom Activity",
+    "details": "Doing something cool",
+    "state": "In a custom state",
+    "large_text": "My App",
+    "button1_text": "Website",
+    "button1_url": "https://example.com"
+  }
+}
